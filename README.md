@@ -128,17 +128,12 @@ Attached images from a local run of flyway.io:
 
 ![fly.io swagger](srinath-fly-io.png)
 
-
-Account:
-https://fly.io/apps/mlzc-midterm/monitoring
-
-App:
-https://mlzc-midterm.fly.dev/
-
+Account: https://fly.io/apps/mlzc-midterm/monitoring
+App: https://mlzc-midterm.fly.dev/
+(Note the app has been torn down and is not available)
 
 ## Source Code
-
-
+https://github.com/sdronava/mlzc_midterm
 
 
 ### (Reference) Project Requirements Page:
